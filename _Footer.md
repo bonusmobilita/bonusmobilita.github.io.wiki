@@ -1,0 +1,2 @@
+### Attenzione
+Alcuni dati sui comuni potrebbero essere errarti o mancanti, si declina ogni respinsabilità. Fonte dati comuni [link](https://github.com/matteocontrini/comuni-json). Segnala [qui](https://github.com/bonusmobilita/bonusmobilita.github.io/issues) eventuali errori o problemi.
