@@ -30,7 +30,3 @@ nel caso in cui il sito utilizzi bootstap-italia e jQuery non è necessario il l
 
 il codice `<div id="banner-comune" data-comune="F205"></div>` determina la posizione del banner.
 
-## importente
-### Alcuni dati sui comuni potrebbero essere errarti o mancanti, si declina ogni responsabilità. Apri un issue per segnalare eventuali errori o problemi.
-
-
